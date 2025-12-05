@@ -1,0 +1,81 @@
+*{
+    background-color: rgb(47, 45, 70);
+}
+
+a{
+    background-color: rgb(31, 31, 54);
+    text-decoration: none;
+}
+
+
+
+.navbar{
+    background-color: rgb(31, 31, 54);
+    width: auto;
+    height: 75px;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 8px;
+    border-radius: 26px;
+
+}
+
+.navbar-btn{
+    background-color: rgb(31, 31, 54);
+    font-family: cursive, sans-serif;
+    font-size: 130%;
+    color: aliceblue;
+    cursor: pointer;
+}
+
+.navbar-btn:hover{
+    color: aqua;
+    cursor: pointer;
+}
+
+.content{
+    color: aliceblue;
+    font-size: x-large;
+    font-family: cursive, sans-serif;
+}
+
+form{
+    position: absolute;
+}
+
+.tela{
+    width: auto;
+    min-height: 89vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ballon{
+    width: 500px;
+    height: 500px;
+    background-color: rgb(140, 141, 201);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-style: solid;
+    border-radius: 50px;
+    border-color: aliceblue;
+    color: black;
+}
+
+.dados_login{
+    background-color: rgb(140, 141, 201);
+}
+
+.texto{
+    background-color: rgb(140, 141, 201);
+    font-size: large;
+    font-family: cursive, sans-serif;
+}
+
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    font-size: large;
+}
